@@ -1,0 +1,13 @@
+Name: Natukunda Christine
+Reg. Number: VU-BIT-2607-4196-EVE
+Role: Flowchart Designer
+
+What i produced:
+Prepared and designed the program flowchart for case 29, Version E using draw io.
+saved the editable flowchart file in the group's designs folder.
+Participated in all group discussions concerning this project.
+
+My Commit IDs:
+ee65020-Add final coursework flowchart
+1a99d45-Add draw io flowchart
+
