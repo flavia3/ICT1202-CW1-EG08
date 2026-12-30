@@ -6,4 +6,6 @@ What I poduced:
   -the pseudocode for receipt slip that must be printed
   -output and input for item 3, for weeks band and also worked on the switches.
 my main commits (short commit IDS):
-  -commit ID: 56322917
+  -commit ID:  84bb61b1f235a6cbc1b4a23ae326fb6515dad066
+  -commit ID:  263a3ca81d20b756a35bf2de414a85bd41c2ebd6
+
