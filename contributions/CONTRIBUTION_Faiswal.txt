@@ -1,0 +1,11 @@
+Name: Faiswal Mpiima
+Reg. Number: VU-BIT-2607-2081-EVE
+Role: Problem Analyst
+
+What i produced:
+I analized the case study together with Moses Mbatya and designed the IPO table for all our inputs, What the system had to process and the information or Data to be output.
+Saved the problem analysis pdf and docs file in the groups analysis folder.
+Participated in all group discussions concerning this project.
+
+My Commit IDs:
+
