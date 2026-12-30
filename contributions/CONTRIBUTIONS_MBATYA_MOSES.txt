@@ -1,2 +1,10 @@
-NAME: Mbatya moses
-REGNO: VU-BBC-2611-2793-EVE
+Name: Mbatya Moses
+Reg. Number: VU-BBC-2611-2793-EVE
+Role: Problem Analyst
+
+What i produced:
+I analized the case study together with Mpiima Faiswal and came up with the analysis of the project, designed the IPO table for all our inputs, What the system had to process and the information or Data to be output.
+Saved the problem analysis pdf and docs file in the groups analysis folder.
+Participated in all group discussions concerning this project.
+
+My Commit IDs:c3ee440 
