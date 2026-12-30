@@ -1,0 +1,11 @@
+Name: ARUMADRI WALTER
+REG NO: VU-2607-2974-EVE
+Role: Working on the Pseudocode
+
+Description;
+We happenned to work hand in hand with Alafah Yigah to come up with the psuedocode for 
+EG08 Version E, More especially with Both the Problem analysis and the IPO table as refrence 
+which the team came up with and finally prepared the pseudocode as displayed in the Github.
+Togther with participation in All the group discussions
+
+My commit IDs:
