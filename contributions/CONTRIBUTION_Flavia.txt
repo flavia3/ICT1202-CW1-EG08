@@ -1,0 +1,9 @@
+Name: Nakyejjwe Flavia
+Reg. number: VU-BCS-2607-3362-EVE 
+Role: Group leader
+
+What i produced:
+Participated in all group discussions concerning the project.
+Coordinated all group members to participate in the project progress.
+Worked on the setting up the group repository.
+Worked on the c code files especially at the part of using switch case alongside the if else conditions
