@@ -9,3 +9,23 @@ Role: Group Member
 Name: Natukunda Christine
 Reg. Number: VU-BIT-2607-4196-EVE
 Role: Flowchart Designer
+
+
+
+This is how the roles were splitted to ensure each person participates
+
+Problem analysts - Faiswal Mpiima
+                 - Mbatya Moses
+
+Pseudocode    - Arumadri Walter
+              - Yiga Alafah
+    
+Flow chart    - Natukunda Christine
+              - Beije Kevin
+
+Coders       - Buwembo Vianney Jean.M
+             - Nakyejjwe Flavia
+             - Nakaggwa Zainab Babirye
+
+Testers     - Sseruyange Edrine
+            - Tamale Raymond
