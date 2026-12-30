@@ -1,0 +1,64 @@
+START
+    SET BAND_1_MAX = 4, BAND_2_MAX = 12
+    SET MAX_WEEKS = 52, MAX_BAGS = 1000
+    SET MAIZE_RATE_1 = 500, MAIZE_RATE_2 = 400, MAIZE_RATE_3 = 300
+    SET BEANS_RATE_1 = 600, BEANS_RATE_2 = 500, BEANS_RATE_3 = 400
+    SET COFFEE_RATE_1 = 900, COFFEE_RATE_2 = 750, COFFEE_RATE_3 = 600
+    DISPLAY program name, client name, group number
+    INPUT cropCategory
+    IF cropCategory is not a whole number from 1 to 3 THEN
+        DISPLAY "Rejected: Crop category must be 1, 2 or 3."
+        STOP
+    ENDIF
+    INPUT bags
+    IF bags is not a whole number from 1 to MAX_BAGS THEN
+        DISPLAY "Rejected: Number of bags must be a whole number
+                 from 1 to 1,000."
+        STOP
+    ENDIF
+    INPUT weeks
+    IF weeks is not a whole number from 1 to MAX_WEEKS THEN
+        DISPLAY "Rejected: Weeks stored must be a whole number
+                 from 1 to 52 weeks."
+        STOP
+    ENDIF
+    SWITCH cropCategory
+        CASE 1:
+            IF weeks <= BAND_1_MAX THEN
+                rate = MAIZE_RATE_1
+            ELSE IF weeks <= BAND_2_MAX THEN
+                rate = MAIZE_RATE_2
+            ELSE
+                rate = MAIZE_RATE_3
+            ENDIF
+        CASE 2:
+            IF weeks <= BAND_1_MAX THEN
+                rate = BEANS_RATE_1
+            ELSE IF weeks <= BAND_2_MAX THEN
+                rate = BEANS_RATE_2
+            ELSE
+                rate = BEANS_RATE_3
+            ENDIF
+        CASE 3:
+            IF weeks <= BAND_1_MAX THEN
+                rate = COFFEE_RATE_1
+            ELSE IF weeks <= BAND_2_MAX THEN
+                rate = COFFEE_RATE_2
+            ELSE
+                rate = COFFEE_RATE_3
+            ENDIF
+    ENDSWITCH
+    storageFee = bags * weeks * rate
+    costPerBag = storageFee / bags
+    today = current date from the computer
+    receiptNumber = random number from 1000 to 9999
+    DISPLAY receiptNumber, today, crop category, bags, weeks
+    IF weeks <= BAND_1_MAX THEN
+        DISPLAY week band "1 to 4"
+    ELSE IF weeks <= BAND_2_MAX THEN
+        DISPLAY week band "5 to 12"
+    ELSE
+        DISPLAY week band "13 to 52"
+    ENDIF
+    DISPLAY rate, storageFee, costPerBag
+STOP

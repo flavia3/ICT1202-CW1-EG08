@@ -1,0 +1,8 @@
+NAME:       YIGA ALAFAH
+Reg. number :VU-BSF-2607-4131-EVE
+Role: Pseudocode
+What I poduced:
+  -participated in all group discussions
+  -the pseudocode for receipt slip that must be printed
+  -output and input for item 3, for weeks band and also worked on the switches.
+my main commits (short commit IDS):
