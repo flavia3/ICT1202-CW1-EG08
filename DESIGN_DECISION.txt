@@ -1,0 +1,21 @@
+1. We created variables and constants for the rates and limits provided in the question.
+
+2. We used switch case to identify the crop category and assign the appropriate storage rates.
+
+3. We used if-else statements to determine the storage duration band (1–4, 5–12 and 13–52 weeks).
+
+4. We used scanf() to collect user inputs and validate them to ensure that only acceptable values are entered.
+
+5. We used arithmetic operators (* and /) to calculate the total storage fee and average cost per bag.
+
+6. We used the time() and localtime() functions from time.h to obtain and format the current transaction date.
+
+7. We used srand() and rand() to generate a random receipt number between 1000 and 9999.
+
+8. We used printf() to display information and format the receipt.
+
+9. We used %-26s to left-align text within a 26-character space, ensuring that receipt labels are displayed neatly. The %12d format was used to right-align numerical values within 12 spaces.
+
+10. We used conditional statements to format large amounts with comma separators for easier reading.
+
+11. We used return 0 to terminate the program after successful execution or when invalid input is entered.
