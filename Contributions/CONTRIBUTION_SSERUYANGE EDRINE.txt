@@ -3,7 +3,7 @@ Reg. number :VU-BCS-2607-3083-EVE
 Role: Tester
 What I produced:
   -participated in all group discussions
-  -tested the code with all rows and verified the results
+  -tested the code with Tamale for all rows and saved the results
   -
 my main commits (commit IDS):
   -commit ID: dec219eff665a74e4a8d0382d5b2aeb597eeae0a

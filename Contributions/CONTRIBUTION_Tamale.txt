@@ -1,0 +1,7 @@
+NAME:  Tamale Raymond
+Reg. number :VU-BIT-2607-0072-EVE
+Role: Tester
+
+What I produced:
+  -participated in all group discussions
+  -tested the code with Sseruyange for all rows and helped in verifying the results
