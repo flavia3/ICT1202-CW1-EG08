@@ -1,0 +1,9 @@
+Name: BUWEMBO VIANNEY JEAN.M
+REG NO: VU-BIT-2611-2110-EVE
+Role: C Program Development and Testing
+
+Description;
+I participated in the development and implementation of the C program for EG08 Version E. I worked on declaring and separating variables, implementing the program logic and storage fee calculations according to the given problem requirements.
+I also participated in testing and debugging the program to ensure that it produced the expected results. I took part in group discussions and explained the code during the group presentation.
+
+My commit IDs:
