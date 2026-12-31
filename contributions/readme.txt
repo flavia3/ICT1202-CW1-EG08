@@ -10,6 +10,10 @@ Name: Natukunda Christine
 Reg. Number: VU-BIT-2607-4196-EVE
 Role: Flowchart Designer
 
+Name: Tamale Raymond
+Reg number: VU-BIT-2607-0072-EVE
+Role: Tester
+
 
 
 This is how the roles were splitted to ensure each person participates
@@ -29,3 +33,6 @@ Coders       - Buwembo Vianney Jean.M
 
 Testers     - Sseruyange Edrine
             - Tamale Raymond
+
+We had online meetings to discuss the project progress, correct each other's work and also explain what each group did from their assigned roles.
+Some team members had no access to laptops however they participated in meetings
