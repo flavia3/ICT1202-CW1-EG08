@@ -8,4 +8,9 @@ Coordinated all group members to participate in the project progress.
 Worked on the setting up the group repository.
 Worked on the c code files especially at the part of using switch case alongside the if else conditions
 Ran my test row and added screenshots
+Help commit teamamte's work that had no laptops
+
+commit ID: a2e6b52571eea7613a908d2ee831d79825110e2d
+            86c07a784c0f2315a64eb6e3d0f91506ffe60ece
+            4573ef9267b32bbabf3e5bc022b776b1d355a0c0
 
